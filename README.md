@@ -20,4 +20,7 @@ https://lisheng12345.github.io/ai-practice/
 
 ```text
 ai-practice/
-└── index.html
+├── index.html
+├── projects.html
+└── README.md
+
