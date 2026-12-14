@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>练习作品 - My Dev Practice</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --text: #1e293b;
+      --muted: #64748b;
+      --primary: #16a34a;
+      --primary-dark: #15803d;
+      --card: #ffffff;
+      --shadow: 0 12px 30px rgba(15, 23, 42, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Microsoft YaHei", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 6%;
+      background: var(--card);
+      box-shadow: var(--shadow);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .hero {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 80px 6%;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      margin-bottom: 20px;
+      line-height: 1.3;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 18px;
+      margin-bottom: 32px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 32px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 16px;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: var(--primary-dark);
+    }
+
+    .project-list {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px 6% 60px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+      font-size: 20px;
+    }
+
+    .card p {
+      color: var(--muted);
+    }
+
+    .card a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    .card a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 6%;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 28px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">My Dev Practice</div>
+      <ul class="nav-links">
+        <li><a href="index.html#home">首页</a></li>
+        <li><a href="index.html#skills">技能</a></li>
+        <li><a href="projects.html">作品</a></li>
+        <li><a href="index.html#contact">联系</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>练习作品</h1>
+      <p>这里记录我在前端练习中完成的页面、结构和后续小项目。</p>
+      <a class="btn" href="index.html">返回首页</a>
+    </section>
+
+    <section class="project-list">
+      <div class="grid">
+        <div class="card">
+          <h3>静态落地页雏形</h3>
+          <p>第一个主页，包含导航、首屏介绍、技能卡片和基础响应式布局。</p>
+          <p><a href="index.html">查看主页</a></p>
+        </div>
+        <div class="card">
+          <h3>多页面结构</h3>
+          <p>练习主页与作品页之间的导航跳转，复用统一的颜色、间距和卡片样式。</p>
+        </div>
+        <div class="card">
+          <h3>后续小项目</h3>
+          <p>后续继续补充页面组件、交互效果和更多静态练习。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    © 2026 My Dev Practice · 学习练习用途
+  </footer>
+</body>
+</html>
